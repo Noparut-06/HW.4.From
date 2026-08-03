@@ -1,0 +1,188 @@
+/* ==========================================
+   School Admission Form Styling (style.css)
+   ========================================== */
+
+/* Google Fonts Import (Kanit for clean Thai typography) */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Kanit', 'Prompt', 'Sarabun', sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 30px 15px;
+    line-height: 1.6;
+}
+
+/* Form Container */
+form {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 720px;
+    padding: 40px 45px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-top: 6px solid #1e3a8a; /* Soft Navy Accent */
+}
+
+/* Headings */
+h1 {
+    color: #1e3a8a;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+h2 {
+    color: #2563eb;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+h2::before {
+    content: '';
+    display: inline-block;
+    width: 4px;
+    height: 18px;
+    background-color: #2563eb;
+    margin-right: 8px;
+    border-radius: 2px;
+}
+
+/* Form Section Styling */
+section {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    font-weight: 500;
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* Custom spacing for special labels */
+label.peple, label.addHome, label.avg {
+    margin-top: 15px;
+}
+
+/* Input Fields, Selects, and Textarea */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1e293b;
+    background-color: #ffffff;
+    transition: all 0.25s ease-in-out;
+    outline: none;
+}
+
+/* Focus State for Input Fields */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Placeholder Styling */
+::placeholder {
+    color: #94a3b8;
+    opacity: 1;
+}
+
+/* Textarea Specific Styling */
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+/* File Input Styling */
+input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    background-color: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #475569;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+input[type="file"]:hover {
+    border-color: #2563eb;
+    background-color: #f0f7ff;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    width: 100%;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background-color 0.25s ease, transform 0.1s ease;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
+}
+
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+button[type="submit"]:active {
+    transform: scale(0.99);
+}
+
+/* Responsive Design for Mobile Devices */
+@media (max-width: 600px) {
+    form {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+}
